@@ -32,3 +32,7 @@ Mets ta clé d'API dans `config.json` avant la dernière commande. Copie ensuite
 - Le robot ne peut écrire que sur la clé USB, mais c'est une protection dans l'extension, pas un vrai bac à sable
 - Testé sous Windows 11 (x64), pas sur ARM
 - Le nom du robot est dans `build.py`, `src/robot.ts` et les textes de `src`. "Alex" est celui qui offre la clé, à remplacer par ton prénom
+
+## Licence
+
+GPL, version 3 ou ultérieure (`GPL-3.0-or-later`). Copyright 2026 Alex. Les programmes téléchargés par `telecharger.sh` gardent leurs propres licences.
