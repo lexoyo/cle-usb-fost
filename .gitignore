@@ -1,0 +1,5 @@
+dl/
+dist/
+config.json
+*.key
+__pycache__/

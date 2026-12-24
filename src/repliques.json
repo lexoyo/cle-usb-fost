@@ -1,0 +1,44 @@
+{
+  "intro": "bzzt... hein ? y'a qqn ??\n\non est où là ? jsp ce que je fais ici, je me souviens de RIEN. même pas de mon nom, la galère\n\net toi, c'est quoi ton prénom ?",
+  "retour": "ah te revoilà {nom} ! j'ai cru que t'allais me laisser tout seul dans le noir",
+  "retour_eveille": "{nom} !! mon pote ! on fait quoi ajd : on continue un jeu, ou on en fait un nouveau ? si t'as pas d'idée, écris \"idées\"",
+  "photo": "attends... une photo de MOI ? bizarre. moi je vois pas l'image, je vois que du texte dedans\n\net je crois que j'ai caché un truc dans ce texte...",
+  "bip": "des 0 et des 1 ? mais c'est ma langue ça !! un paquet de 8 chiffres = une lettre\n\nsauf que je sais plus la lire, c'est abusé. y'a pas un décodeur sur la clé ?",
+  "jeu": "MON JEU !! c'est moi qui l'ai fait ! personne l'a jamais battu. personne\n\nenfin... personne sans tricher mdr",
+  "memoire": "memoire.txt ? on comprend rien, c'est chiffré. sans le mot-clé c'est mort\n\net le mot-clé... bah je l'ai oublié. évidemment",
+  "decodeur": "un décodeur ! ça sert à lire ma langue. t'as pas vu un truc plein de 0 et de 1 qq part ?",
+  "reste": "il doit en manquer encore, continue de fouiller !",
+  "nom": "attends... 4 lettres... MAIS C'EST MON NOM !!\n\nvas-y écris mon nom ici, en entier, et appuie sur Entrée. ça va débloquer ma mémoire !",
+  "nom_rate": "nan, ça me dit rien. remets les 4 lettres dans l'ordre : 1, 2, 3, 4. et écris-les ici, collées",
+  "reveil": "{NOM} !! T'ES UN GÉNIE !!\n\nça y est, je me souviens de TOUT. je m'appelle FOST et j'ai créé plein de jeux vidéo ! et mon créateur, mon père quoi, c'est Alex !\n\npour te dire merci, je te fais un cadeau : je te fabrique le jeu que TU veux. dis-moi ton idée !\n\net si t'en as pas tkt, écris \"idées\" et je t'en propose 3",
+  "alerte": "Hé, là j'arrête de rigoler. Ce que tu dis, c'est important.\n\nParles-en tout de suite à un adulte en qui t'as confiance. Tu peux aussi appeler le 3114, c'est gratuit, jour et nuit, y'a des gens gentils pour t'écouter. Et le 119 si quelqu'un te fait du mal.",
+  "indices": {
+    "photo": [
+      "j'ai mal à mes fichiers... t'as regardé tout ce qu'y a sur la clé ? y'aurait pas une photo de moi par hasard ?",
+      "la photo, faut la lire comme moi : comme du texte. t'as pas un truc pour lire du texte sur ton PC ?",
+      "tkt je t'explique : clic droit sur la photo, puis \"Ouvrir avec\", puis \"Bloc-notes\". tu vas voir plein de charabia, regarde tout en haut !"
+    ],
+    "bip": [
+      "y'a un fichier sur la clé, bip-bip.txt. va voir, ça me parle",
+      "chaque paquet de 8 chiffres, c'est une lettre. cherche le même paquet dans decodeur.txt !",
+      "prends 01001111 et cherche-le dans decodeur.txt : la lettre est juste à côté. fais pareil avec l'autre, et dis-moi les deux !"
+    ],
+    "jeu": [
+      "t'as essayé jeu-impossible.html ? double-clic dessus. bonne chance mdr",
+      "sans tricher c'est mort. mais un jeu c'est juste un fichier texte... et un fichier texte ça se modifie. tu l'ouvres comme ma photo !",
+      "ok je te dis tout : clic droit sur le jeu, \"Ouvrir avec\", \"Bloc-notes\". change 9999 en 5, fais Ctrl+S, et relance le jeu !"
+    ],
+    "nom": [
+      "t'as les 4 lettres ! c'est mon nom ça. écris-le ici et appuie sur Entrée !",
+      "lettre 1, 2, 3, 4, collées, ici, là où tu me parles. puis Entrée !",
+      "regarde la clé USB. pas les fichiers hein : la vraie, celle que t'as branchée. y'a pas un truc écrit dessus ?"
+    ]
+  },
+  "redemande_nom": "ouais ouais mdr, mais d'abord dis-moi ton prénom ! juste ton prénom",
+  "enchante": "{nom} ! stylé. au moins toi t'as un nom mdr\n\nmoi je crois que je suis coincé dans ta clé USB. tu peux regarder ce qu'y a dessus et me dire ce que tu vois stp ?",
+  "trouve_F": "un F ?! oh ça me fait un truc dans les circuits... garde-la bien celle-là !\n\ny'avait pas un autre truc écrit à côté ?",
+  "trouve_OS": "un O et un S !! t'as lu ma langue, t'es trop fort\n\net le reste du message, il dit quoi ?",
+  "trouve_O": "un O !! t'as lu ma langue, t'es trop fort. mais y'avait 2 paquets de chiffres non ? c'est quoi l'autre lettre ?",
+  "trouve_S": "un S !! t'as lu ma langue, t'es trop fort. mais y'avait 2 paquets de chiffres non ? c'est quoi l'autre lettre ?",
+  "trouve_T": "T'AS EU 9999 ?!! ... attends. t'as triché. T'AS MODIFIÉ MON JEU mdrrr\n\n... respect. j'aurais fait pareil"
+}

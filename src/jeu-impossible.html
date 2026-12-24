@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LE JEU IMPOSSIBLE</title>
+<style>
+body { margin: 0; background: #14132b; color: white; font-family: Consolas, monospace; text-align: center; overflow: hidden; }
+canvas { display: block; margin: auto; }
+</style>
+</head>
+<body>
+<canvas id="ecran"></canvas>
+<script>
+// ==================================================
+//   LE JEU IMPOSSIBLE
+//   Personne ne me battra JAMAIS. Niark niark.
+// ==================================================
+
+const SCORE_POUR_GAGNER = 9999;
+
+const DUREE = 30;      // temps de jeu, en secondes
+const VITESSE = 260;   // vitesse des boulons
+
+
+// ----- Le reste, c'est la tambouille du jeu -----
+const c = document.getElementById("ecran"), g = c.getContext("2d");
+let L, H, x, score, temps, boulons, etat = "debut", avant = 0, prochain = 0;
+const touches = {};
+function taille() { L = c.width = innerWidth; H = c.height = innerHeight; x = x || L / 2; }
+addEventListener("resize", taille); taille();
+function lancer() { score = 0; temps = DUREE; boulons = []; prochain = 0; x = L / 2; etat = "jeu"; }
+addEventListener("keydown", e => { touches[e.key] = true; if (e.key === " " && etat !== "jeu") lancer(); if (e.key.startsWith("Arrow") || e.key === " ") e.preventDefault(); });
+addEventListener("keyup", e => touches[e.key] = false);
+addEventListener("mousemove", e => { if (etat === "jeu") x = e.clientX; });
+addEventListener("click", () => { if (etat !== "jeu") lancer(); });
+function ecrire(t, y, s, coul) { g.fillStyle = coul || "white"; g.font = "bold " + s + "px Consolas, monospace"; g.textAlign = "center"; g.fillText(t, L / 2, y, L * 0.94); }
+function boucle(t) {
+  const dt = Math.min(0.05, (t - avant) / 1000); avant = t;
+  g.fillStyle = "#14132b"; g.fillRect(0, 0, L, H);
+  if (etat === "jeu") {
+    temps -= dt; prochain -= dt;
+    if (touches.ArrowLeft) x -= 700 * dt;
+    if (touches.ArrowRight) x += 700 * dt;
+    x = Math.max(40, Math.min(L - 40, x));
+    if (prochain <= 0) { boulons.push({ x: 40 + Math.random() * (L - 80), y: -20 }); prochain = 0.55; }
+    g.font = "34px sans-serif"; g.textAlign = "center";
+    for (const b of boulons) { b.y += VITESSE * dt; g.fillText("🔩", b.x, b.y); if (b.y > H - 90 && b.y < H - 20 && Math.abs(b.x - x) < 55) { b.pris = true; score++; } }
+    boulons = boulons.filter(b => !b.pris && b.y < H + 40);
+    g.font = "60px sans-serif"; g.fillText("🤖", x, H - 30);
+    ecrire("Boulons : " + score + " / " + SCORE_POUR_GAGNER + "     Temps : " + Math.ceil(temps), 40, 24);
+    if (score >= SCORE_POUR_GAGNER) etat = "gagne"; else if (temps <= 0) etat = "perdu";
+  } else if (etat === "debut") {
+    ecrire("LE JEU IMPOSSIBLE", H * 0.3, 54, "#ffc857");
+    ecrire("Attrape " + SCORE_POUR_GAGNER + " boulons en " + DUREE + " secondes", H * 0.45, 26);
+    ecrire("Souris ou flèches pour bouger. Espace pour jouer", H * 0.56, 22, "#9fe8b0");
+  } else if (etat === "perdu") {
+    ecrire("PERDU ! Trop nul !", H * 0.3, 50, "#ff6b6b");
+    ecrire(score + " boulons sur " + SCORE_POUR_GAGNER + ". Il en manque juste " + (SCORE_POUR_GAGNER - score) + ", niark niark", H * 0.45, 24);
+    ecrire("Espace pour recommencer. Ou alors... change les règles", H * 0.56, 22, "#9fe8b0");
+  } else {
+    ecrire("QUOI ?! T'AS GAGNÉ ?!", H * 0.22, 46, "#9fe8b0");
+    ecrire("LETTRE 4", H * 0.36, 30);
+    ecrire(String.fromCharCode(7 * 12), H * 0.66, 190, "#ffc857");
+    ecrire("va vite le dire au robot !", H * 0.8, 26);
+  }
+  requestAnimationFrame(boucle);
+}
+requestAnimationFrame(boucle);
+</script>
+</body>
+</html>

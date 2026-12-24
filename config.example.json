@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1",
+  "cle": "METS-TA-CLE-ICI",
+  "petit": "google/gemma-3-4b-it",
+  "petit_compat": {
+    "thinkingFormat": "openrouter",
+    "openRouterRouting": {
+      "data_collection": "deny"
+    }
+  },
+  "gros": "z-ai/glm-5.3",
+  "gros_compat": {
+    "thinkingFormat": "openrouter",
+    "openRouterRouting": {
+      "data_collection": "deny",
+      "sort": "throughput"
+    }
+  },
+  "reflexion": "low"
+}

@@ -1,0 +1,29 @@
+LISEZ-MOI
+=========
+
+Il y a quelqu'un dans cette clé USB. Il faut le réveiller.
+
+
+POUR COMMENCER
+1. Branche la clé sur un PC Windows connecté à Internet
+2. Double-clique sur REVEILLE-MOI
+3. Si Windows affiche un avertissement, clique sur "Informations complémentaires", puis sur "Exécuter quand même"
+4. Écris au robot, puis appuie sur Entrée
+
+
+BON À SAVOIR
+- Tu es bloqué ? Écris "indice" au robot
+- Pour arrêter, ferme la fenêtre. Ta partie est enregistrée sur la clé
+- Pour continuer, relance REVEILLE-MOI
+- Rien ne s'installe sur l'ordinateur
+- Ne touche pas au dossier "moteur" : c'est le robot !
+
+
+TOUT RECOMMENCER
+Ferme le robot, puis double-clique sur REMISE-A-ZERO. Le robot oublie tout, même toi. Les jeux du dossier "jeux" sont gardés.
+
+
+POUR LES PARENTS
+Le robot est une intelligence artificielle en ligne : ce qu'on lui écrit est envoyé sur Internet. Mieux vaut ne pas lui donner de nom de famille, d'adresse, de numéro de téléphone ni de mot de passe. Il peut aussi se tromper.
+Il ne coûte rien à utiliser. Il a une limite d'utilisation par mois : s'il ne répond plus, il faut peut-être attendre le mois suivant.
+Une question ? Demandez à Alex.
