@@ -5,6 +5,7 @@
   "petit_compat": {
     "thinkingFormat": "openrouter",
     "openRouterRouting": {
+      "zdr": true,
       "data_collection": "deny"
     }
   },
@@ -12,6 +13,7 @@
   "gros_compat": {
     "thinkingFormat": "openrouter",
     "openRouterRouting": {
+      "zdr": true,
       "data_collection": "deny",
       "sort": "throughput"
     }

@@ -24,6 +24,6 @@ Ferme le robot, puis double-clique sur REMISE-A-ZERO. Le robot oublie tout, mêm
 
 
 POUR LES PARENTS
-Le robot est une intelligence artificielle en ligne : ce qu'on lui écrit est envoyé sur Internet. Mieux vaut ne pas lui donner de nom de famille, d'adresse, de numéro de téléphone ni de mot de passe. Il peut aussi se tromper.
+Le robot est une intelligence artificielle en ligne : ce qu'on lui écrit est envoyé sur Internet, à OpenRouter puis à une société qui fait tourner l'IA, souvent aux États-Unis. Le jeu ne choisit que des sociétés qui s'engagent à ne pas conserver les messages. Mieux vaut quand même ne pas lui donner de nom de famille, d'adresse, de numéro de téléphone ni de mot de passe. Il peut aussi se tromper.
 Il ne coûte rien à utiliser. Il a une limite d'utilisation par mois : s'il ne répond plus, il faut peut-être attendre le mois suivant.
 Une question ? Demandez à Alex.
