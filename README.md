@@ -23,7 +23,11 @@ cp config.example.json config.json
 python3 build.py config.json
 ```
 
-Mets ta clé d'API dans `config.json` avant la dernière commande. Copie ensuite le contenu de `dist/CLE-USB` sur une clé USB en exFAT. Les solutions sont dans `dist/solutions.txt`, à ne pas mettre sur la clé.
+Mets ta clé d'API dans `config.json` avant la dernière commande. Copie ensuite le contenu de `dist/CLE-USB` sur une clé USB en exFAT. Tu peux aussi envoyer ce dossier dans un zip, à extraire avant de jouer. Les solutions sont dans `dist/solutions.txt`, à ne pas mettre sur la clé.
+
+## Choisir le caractère du robot
+
+Dans `config.json`, `caractere` vaut `sms` (par défaut, les textes de `src`) ou le nom d'un dossier de `src/caracteres`, comme `raleur`. Un fichier de ce dossier remplace celui du même nom dans `src`. Pour un nouveau caractère, crée un dossier avec `endormi.md`, `voix.txt` et `repliques.json`.
 
 ## À savoir
 

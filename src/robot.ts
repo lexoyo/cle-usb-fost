@@ -47,8 +47,8 @@ function prenom(message: string) {
   return t.toLowerCase().replace(/(^|[\s'-])\p{L}/gu, (c) => c.toUpperCase());
 }
 
-const TETE_ENDORMIE = ["   _______", "  | x   o |   nom     : ? ? ?", "  |  ~~~  |   memoire : ", "  |_______|   humeur  : bof"];
-const TETE_REVEILLEE = ["   ___i___", "  | O   O |   nom     : FOST", "  |  \\_/  |   memoire : 100 %", "  |_______|   humeur  : trop content"];
+const TETE_ENDORMIE = ["   _______", "  | x   o |   nom     : ? ? ?", "  |  ~~~  |   memoire : ", "  |_______|   humeur  : "];
+const TETE_REVEILLEE = ["   ___i___", "  | O   O |   nom     : FOST", "  |  \\_/  |   memoire : 100 %", "  |_______|   humeur  : "];
 
 export default function (pi: any) {
   const etat = Object.assign({ lancements: 0, vus: [], lettres: [], niveaux: {}, bloque: 0, cle: "", joueur: "", demandes: 0 }, existsSync(ETAT) ? JSON.parse(lire(ETAT)) : {});
@@ -73,7 +73,8 @@ export default function (pi: any) {
     if (!ctx.hasUI) return;
     ctx.ui.setTitle(etat.cle ? "F O S T" : "? ? ?");
     const pct = [3, 25, 40, 55, 75][etat.lettres.length];
-    const tete = etat.cle ? TETE_REVEILLEE : TETE_ENDORMIE.map((l) => (l.endsWith("memoire : ") ? l + pct + " %" : l));
+    const humeur = R.humeurs[etat.cle ? 1 : 0];
+    const tete = (etat.cle ? TETE_REVEILLEE : TETE_ENDORMIE).map((l) => (l.endsWith("memoire : ") ? l + pct + " %" : l.endsWith("humeur  : ") ? l + humeur : l));
     const pied = etat.cle ? " Ecris ton idee de jeu, ou \"idees\". Tes jeux sont dans le dossier jeux" : " Ecris au robot, puis Entree. Bloque ? Ecris \"indice\"";
     ctx.ui.setHeader((_t: any, th: any) => ({ render: (w: number) => ["", ...tete.map((l) => th.fg(etat.cle ? "success" : "warning", l.slice(0, w))), ""], invalidate() {} }));
     ctx.ui.setFooter((_t: any, th: any) => ({ render: (w: number) => [th.fg("dim", pied.slice(0, w))], invalidate() {} }));
@@ -127,7 +128,7 @@ export default function (pi: any) {
       etat.bloque = 0;
       const os = etat.lettres.includes("O") && etat.lettres.includes("S");
       const cle = nouvelles.every((l) => "OS".includes(l)) && os ? "trouve_OS" : "trouve_" + nouvelles[0];
-      const debut = nouvelles.length === 1 || cle === "trouve_OS" ? R[cle] : "oh plusieurs lettres d'un coup ! t'es chaud toi";
+      const debut = nouvelles.length === 1 || cle === "trouve_OS" ? R[cle] : R.plusieurs;
       return debut + (etat.lettres.length === 4 ? "\n\n" + R.nom : nouvelles[0] === "T" ? "\n\n" + R.reste : "");
     }
     if (/\bINDICE|\bAIDE|BLOQUE|COMPREND|CAPTE RIEN|JE SAIS PAS|JSP\b|CHAIS PAS|TROUVE PAS|VOIS PAS|Y ARRIVE PAS|COMMENT (ON|JE|FAIRE)/.test(t)) return indice();

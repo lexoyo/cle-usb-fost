@@ -16,5 +16,6 @@
       "sort": "throughput"
     }
   },
-  "reflexion": "low"
+  "reflexion": "low",
+  "caractere": "sms"
 }

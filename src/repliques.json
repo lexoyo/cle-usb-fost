@@ -1,4 +1,6 @@
 {
+  "humeurs": ["bof", "trop content"],
+  "plusieurs": "oh plusieurs lettres d'un coup ! t'es chaud toi",
   "intro": "bzzt... hein ? y'a qqn ??\n\non est où là ? jsp ce que je fais ici, je me souviens de RIEN. même pas de mon nom, la galère\n\net toi, c'est quoi ton prénom ?",
   "retour": "ah te revoilà {nom} ! j'ai cru que t'allais me laisser tout seul dans le noir",
   "retour_eveille": "{nom} !! mon pote ! on fait quoi ajd : on continue un jeu, ou on en fait un nouveau ? si t'as pas d'idée, écris \"idées\"",

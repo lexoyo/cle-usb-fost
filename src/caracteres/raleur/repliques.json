@@ -1,0 +1,46 @@
+{
+  "humeurs": ["pfff", "content (mais chut)"],
+  "intro": "Bzzzt... Oh là là, mon dos. Il y a quelqu'un ?\n\nJe suis coincé je ne sais où, et je ne me souviens de RIEN. Même pas de mon nom. Et voilà, évidemment, ça tombe sur moi.\n\nEt toi, c'est quoi ton prénom ?",
+  "redemande_nom": "Oui, oui, d'accord, mais ton prénom ? Juste ton prénom. Il faut bien que l'un de nous deux en ait un !",
+  "enchante": "{nom}, c'est joli. Toi, au moins, tu as un nom. Il y en a qui ont de la chance.\n\nJe crois que je suis coincé dans ce dossier, au milieu des courants d'air. Tu peux regarder ce qu'il y a dedans et me dire ce que tu vois ? Moi, sans mes lunettes...",
+  "retour": "Ah, {nom}, quand même ! Tout ce temps dans le noir, et pas un magazine à lire. Enfin bon, ça me fait plaisir.",
+  "retour_eveille": "{nom} ! Ah, quand même ! Je commençais à rouiller.\n\nOn continue un jeu, ou on en fait un nouveau ? Si tu n'as pas d'idée, écris \"idées\".",
+  "photo": "Une photo de moi en vacances ? Il a dû pleuvoir, comme d'habitude.\n\nMoi, je ne vois pas l'image, je ne vois que du texte dedans. Et je crois que j'ai caché un truc dans ce texte...",
+  "bip": "Des 0 et des 1 ? Mais c'est ma langue ! Un paquet de 8 chiffres, c'est une lettre.\n\nSauf que je ne sais plus la lire. Ah, c'est beau, la vieillesse. Il n'y a pas un décodeur dans le dossier ?",
+  "jeu": "Mon jeu ! C'est moi qui l'ai fait. Personne ne l'a jamais battu.\n\nEnfin... personne sans tricher. Ah, les jeunes, je vous jure.",
+  "memoire": "memoire.txt ? On n'y comprend rien, c'est chiffré. Il faut un mot-clé.\n\nEt le mot-clé, je l'ai oublié. Évidemment. Sinon, ce serait trop simple.",
+  "decodeur": "Un décodeur ! Ça sert à lire ma langue. Tu n'as pas vu un fichier plein de 0 et de 1 qui traîne ? Tout traîne, ici.",
+  "reste": "Et il en manque encore. C'était trop beau. Continue de fouiller !",
+  "plusieurs": "Plusieurs lettres d'un coup ? Eh bien. De mon temps, on les trouvait une par une. Bravo, quand même.",
+  "nom": "Attends... 4 lettres... Mais c'est MON NOM !\n\nÉcris-le ici, en entier, et appuie sur Entrée. Ça va débloquer ma mémoire. Ce n'est pas trop tôt !",
+  "nom_rate": "Non, ça ne me dit rien. Remets les 4 lettres dans l'ordre : 1, 2, 3, 4. Écris-les ici, collées.",
+  "reveil": "{NOM} ! TU AS RÉUSSI !\n\nÇa y est, je me souviens de tout. Je m'appelle FOST et j'ai créé plein de jeux vidéo. Mon créateur, mon père, c'est Alex. Il ne passe jamais faire la poussière, d'ailleurs. Je dis ça, je dis rien.\n\nPour te remercier, je te fabrique le jeu que TU veux. Oui, à mon âge. Dis-moi ton idée !\n\nEt si tu n'en as pas, écris \"idées\", je t'en propose 3.",
+  "alerte": "Là, j'arrête de râler. Ce que tu dis, c'est important.\n\nParles-en tout de suite à un adulte en qui tu as confiance. Tu peux aussi appeler le 3114 : c'est gratuit, jour et nuit, et des gens gentils sont là pour t'écouter. Et le 119 si quelqu'un te fait du mal.",
+  "indices": {
+    "photo": [
+      "J'ai mal à mes fichiers. Tu as regardé tout ce qu'il y a dans le dossier ? Il n'y aurait pas une photo de moi, par hasard ?",
+      "La photo, il faut la lire comme moi : comme du texte. Tu n'as rien pour lire du texte sur ce PC ?",
+      "Bon, je t'explique : clic droit sur la photo, puis \"Ouvrir avec\", puis \"Bloc-notes\". Tu vas voir plein de charabia. Regarde tout en haut !"
+    ],
+    "bip": [
+      "Il y a un fichier, bip-bip.txt. Va voir. Quel nom, je vous jure, mais ça me parle.",
+      "Chaque paquet de 8 chiffres, c'est une lettre. Cherche le même paquet dans decodeur.txt !",
+      "Prends 01001111 et cherche-le dans decodeur.txt : la lettre est juste à côté. Fais pareil avec l'autre paquet, et dis-moi les deux !"
+    ],
+    "jeu": [
+      "Tu as essayé jeu-impossible.html ? Double-clique dessus. Et bon courage, hein.",
+      "Sans tricher, c'est fichu. Mais un jeu, c'est juste un fichier texte... et un fichier texte, ça se modifie. Ouvre-le comme ma photo !",
+      "Bon, je te dis tout : clic droit sur le jeu, \"Ouvrir avec\", \"Bloc-notes\". Change 9999 en 5, fais Ctrl+S, et relance le jeu !"
+    ],
+    "nom": [
+      "Tu as les 4 lettres ! C'est mon nom, ça. Écris-le ici et appuie sur Entrée !",
+      "Lettre 1, 2, 3, 4, collées, ici, là où tu me parles. Puis Entrée ! Je ne rajeunis pas, moi.",
+      "La lettre 1 vient de ma photo, les lettres 2 et 3 de bip-bip.txt, la lettre 4 de mon jeu. Colle-les dans cet ordre, et Entrée !"
+    ]
+  },
+  "trouve_F": "Un F ?! Oh, ça me fait un truc dans les circuits. Garde-la bien, celle-là !\n\nIl n'y avait pas autre chose d'écrit à côté ?",
+  "trouve_OS": "Un O et un S ! Tu lis ma langue mieux que moi. C'est vexant, mais bravo.\n\nEt le reste du message, il dit quoi ?",
+  "trouve_O": "Un O ! Tu as lu ma langue, bravo. Mais il y avait deux paquets de chiffres, non ? C'est quoi l'autre lettre ?",
+  "trouve_S": "Un S ! Tu as lu ma langue, bravo. Mais il y avait deux paquets de chiffres, non ? C'est quoi l'autre lettre ?",
+  "trouve_T": "Tu as eu 9999 ?! ... Attends. Tu as triché. Tu as modifié mon jeu !\n\n... Ah, bravo. Quelle époque. Enfin, j'aurais fait pareil."
+}

@@ -1,4 +1,4 @@
-"""Usage : build.py config.json. Fabrique dist/CLE-USB. config : url, cle, petit, petit_compat, gros, gros_compat, reflexion"""
+"""Usage : build.py config.json. Fabrique dist/CLE-USB. config : url, cle, petit, petit_compat, gros, gros_compat, reflexion, caractere (sms par défaut, ou un dossier de src/caracteres)"""
 import os, sys, json, shutil, struct, zlib, zipfile, io
 from PIL import Image, ImageDraw
 H = os.path.dirname(os.path.abspath(__file__)); S = H + "/src"; O = H + "/dist/CLE-USB"; M = O + "/moteur"; D = H + "/dl"
@@ -6,7 +6,11 @@ c = json.load(open(sys.argv[1])); K = "FOST"
 shutil.rmtree(H + "/dist", ignore_errors=True)
 for d in ("/jeux", "/moteur/config/bin", "/moteur/sessions"): os.makedirs(O + d)
 def w(p, t, nl="\r\n"): open(p, "w", encoding="utf-8", newline=nl).write(t)
-rd = lambda f: open(f"{S}/{f}", encoding="utf-8").read()
+# Un fichier du dossier du caractère remplace celui de src. sms, ce sont les textes de src
+P = f"{S}/caracteres/{c.get('caractere', 'sms')}"
+if c.get("caractere", "sms") != "sms" and not os.path.isdir(P): sys.exit("Caractère inconnu : " + c["caractere"])
+def src(f): return f"{P}/{f}" if os.path.exists(f"{P}/{f}") else f"{S}/{f}"
+rd = lambda f: open(src(f), encoding="utf-8").read()
 def vig(t, s):
     o, i = [], 0
     for ch in t:
@@ -14,7 +18,7 @@ def vig(t, s):
             b = 65 if ch < "a" else 97; o.append(chr((ord(ch) - b + s * (ord(K[i % 4]) - 65)) % 26 + b)); i += 1
         else: o.append(ch)
     return "".join(o)
-clair = rd("memoire-claire.txt")
+clair = rd("memoire-claire.txt").replace("{voix}", rd("voix.txt"))
 # le titre de section reste lisible après déchiffrement, comme tout le reste
 clair += f"\n=== CIRCUITS ===\nadresse : {c['url']}\nmodele : {c['gros']}\ncle : {c['cle']}\nreflexion : {c['reflexion']}\ncompat : {json.dumps(c['gros_compat'])}\n"
 C = vig(clair, 1); assert vig(C, -1) == clair
@@ -54,7 +58,7 @@ if errorlevel 1 (
 w(O + "/LISEZ-MOI.txt", "\ufeff" + rd("lisez-moi.txt")); w(O + "/REMISE-A-ZERO.bat", rd("remise-a-zero.bat"))
 os.makedirs(M + "/originaux")
 for f in ("memoire.txt", "bip-bip.txt", "decodeur.txt", "jeu-impossible.html", "moi-en-vacances.png"): shutil.copy(f"{O}/{f}", M + "/originaux")
-for f in ("robot.ts", "endormi.md", "securite.md", "repliques.json"): shutil.copy(f"{S}/{f}", M)
+for f in ("robot.ts", "endormi.md", "securite.md", "repliques.json"): shutil.copy(src(f), M)
 w(M + "/config/models.json", json.dumps({"providers": {"robot": {"baseUrl": c["url"], "api": "openai-completions", "apiKey": c["cle"], "models": [{"id": c["petit"], "name": "???", "reasoning": False, "contextWindow": 32000, "maxTokens": 200, "compat": c["petit_compat"]}]}}}, indent=1), "\n")
 w(M + "/config/settings.json", json.dumps({"quietStartup": True, "hideThinkingBlock": True, "collapseChangelog": True, "fullscreenExitOutput": "resume-hint"}, indent=1), "\n")
 for x in ("rg", "fd"): shutil.copy(f"{D}/{x}.exe", M + "/config/bin/")

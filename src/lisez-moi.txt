@@ -1,11 +1,11 @@
 LISEZ-MOI
 =========
 
-Il y a quelqu'un dans cette clé USB. Il faut le réveiller.
+Il y a quelqu'un dans ce dossier. Il faut le réveiller.
 
 
 POUR COMMENCER
-1. Branche la clé sur un PC Windows connecté à Internet
+1. Ouvre ce dossier sur un PC Windows connecté à Internet. Si c'est un fichier zip, fais d'abord clic droit, "Extraire tout"
 2. Double-clique sur REVEILLE-MOI
 3. Si Windows affiche un avertissement, clique sur "Informations complémentaires", puis sur "Exécuter quand même"
 4. Écris au robot, puis appuie sur Entrée
@@ -13,7 +13,7 @@ POUR COMMENCER
 
 BON À SAVOIR
 - Tu es bloqué ? Écris "indice" au robot
-- Pour arrêter, ferme la fenêtre. Ta partie est enregistrée sur la clé
+- Pour arrêter, ferme la fenêtre. Ta partie est enregistrée dans le dossier
 - Pour continuer, relance REVEILLE-MOI
 - Rien ne s'installe sur l'ordinateur
 - Ne touche pas au dossier "moteur" : c'est le robot !
